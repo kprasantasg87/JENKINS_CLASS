@@ -5,4 +5,5 @@ echo "file is available"
 echo "testing"
 else
 echo "file is unavilable"
+echo "i am testing few things"
 fi
