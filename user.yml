@@ -1,6 +1,8 @@
 ---
-- hosts: server
-    - name: user
-        user:
-          name: prasanta
-          state: present
+- hosts: slave 
+  become: true
+  tasks:
+    - name: installation 
+      yum:
+        name: git 
+        state: present 
