@@ -1,0 +1,9 @@
+---
+- name: installation of git
+  hosts: localhost
+  become: true
+  tasks:
+    - name: installatrion
+      yum:
+        name: git
+        state: present
