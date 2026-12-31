@@ -4,6 +4,6 @@
   become: true
   tasks:
     - name: installatrion
-      yum:
-        name: git
+      user:
+        name: prasanta1
         state: present
