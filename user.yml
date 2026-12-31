@@ -1,6 +1,9 @@
 ---
-- hosts: server
-    - name: user
-        user:
-          name: prasanta
-          state: present
+- name: installation of git
+  hosts: localhost
+  become: true
+  tasks:
+    - name: installatrion
+      user:
+        name: prasanta
+        state: present
